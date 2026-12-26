@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+    --bg-primary: 12 15 18;
+    --bg-secondary: 23 27 33;
+    --bg-elevated: 18 22 27;
+    --bg-surface: 18 22 27;
+    --bg-accent: 0 144 255;
+    --content-primary: 233 237 242;
+    --content-secondary: 150 161 176;
+    --content-tertiary: 109 122 139;
+    --content-on-accent: 0 0 0;
+    --border-container: 162 174 189 / 0.12;
+    --btn-primary: 0 144 255;
+    --btn-primary-hover: 19 121 255;
+    --control-neutral: 162 174 189 / 0.12;
+    --control-neutral-hover: 162 174 189 / 0.16;
+}
+
+.dark {
+    color-scheme: dark;
+}
+
+body {
+    background-color: rgb(var(--bg-primary));
+    color: rgb(var(--content-primary));
+    font-family: 'Inter', sans-serif;
+}
+
+/* Utilities */
+.hide-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+.hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+/* Animations */
+.transition-all {
+    transition-property: all;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 0.3s;
+}
+
+/* Custom Classes mimicking Tailwind for speed */
+.bg-bg-primary { background-color: rgb(var(--bg-primary)); }
+.bg-bg-secondary { background-color: rgb(var(--bg-secondary)); }
+.bg-bg-elevated { background-color: rgb(var(--bg-elevated)); }
+.bg-bg-surface { background-color: rgb(var(--bg-surface)); }
+.text-content-primary { color: rgb(var(--content-primary)); }
+.text-content-secondary { color: rgb(var(--content-secondary)); }
+.text-content-tertiary { color: rgb(var(--content-tertiary)); }
+.text-content-on-accent { color: rgb(var(--content-on-accent)); }
+.border-border-container { border-color: rgba(var(--border-container)); }
+.bg-btn-primary { background-color: rgb(var(--btn-primary)); }
+.bg-btn-primary-hover { background-color: rgb(var(--btn-primary-hover)); }
+.bg-control-neutral { background-color: rgba(var(--control-neutral)); }
+.bg-control-neutral-hover { background-color: rgba(var(--control-neutral-hover)); }
+.text-btn-content-accent { color: rgb(var(--bg-accent)); }
