@@ -1,27 +1,47 @@
 <!DOCTYPE html>
-<html lang="ru" class="dark">
+<html lang="ru-RU" class="dark">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b0c0d">
 <title>Lucky Bear Casino - Официальный сайт</title>
-<meta name="description" content="Официальный сайт Lucky Bear Casino. Быстрые выплаты, бонусы и лицензионные слоты.">
+<meta name="description" content="Официальный сайт Lucky Bear Casino. Быстрые выплаты, бонусы до 360% и лицензионные слоты.">
 <link rel="icon" type="image/png" href="images/logo.png">
+<!-- Подключаем стили -->
 <link rel="stylesheet" href="style.css">
+<!-- Скрипты -->
 <script src="site.js" defer></script>
+
 <!-- Yandex.Metrika counter -->
 <script type="text/javascript">
    (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
    m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
    (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
-   ym(115857026, "init", { clickmap:true, trackLinks:true, accurateTrackBounce:true });
+
+   ym(115857026, "init", {
+        clickmap:true,
+        trackLinks:true,
+        accurateTrackBounce:true,
+        webvisor:true
+   });
 </script>
 <noscript><div><img src="https://mc.yandex.ru/watch/115857026" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 <!-- /Yandex.Metrika counter -->
+
+<style>
+/* Экстренная защита от копирования */
+body {
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+</style>
 </head>
 <body class="bg-bg-primary text-content-primary font-sans antialiased overflow-x-hidden">
 
 <!-- Mobile Overlay Menu -->
-<div id="mobile-menu-overlay" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm hidden opacity-0 transition-opacity duration-300">
+<div id="mobile-menu-overlay" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm hidden opacity-0 transition-opacity duration-300 pointer-events-none">
     <div id="mobile-menu-panel" class="absolute bottom-0 left-0 right-0 h-[90vh] bg-bg-elevated rounded-t-3xl transform translate-y-full transition-transform duration-300 flex flex-col">
         <div class="p-6 flex-1 overflow-y-auto">
             <div class="flex justify-between items-center mb-6">
@@ -41,7 +61,7 @@
 </div>
 
 <div class="flex min-h-screen">
-    <!-- Desktop Sidebar (Hidden on Mobile) -->
+    <!-- Desktop Sidebar -->
     <aside class="hidden lg:flex flex-col w-64 h-screen fixed left-0 top-0 bg-bg-surface border-r border-border-container z-40">
         <div class="p-6 border-b border-border-container">
             <a href="/" class="block">
@@ -96,6 +116,7 @@
         </header>
 
         <div class="p-4 lg:p-8 max-w-[1624px] mx-auto">
+            
             <!-- Hero Section -->
             <section class="relative rounded-3xl overflow-hidden mb-8 bg-gradient-to-r from-blue-900 to-purple-900 p-8 lg:p-12 text-center lg:text-left">
                 <div class="relative z-10">
@@ -106,7 +127,7 @@
             </section>
 
             <!-- Slots Carousel -->
-            <section class="mb-12">
+            <section class="relative" role="region" aria-roledescription="carousel">
                 <div class="flex items-center justify-between mb-4">
                     <h2 class="text-2xl font-bold">Слоты</h2>
                     <div class="flex gap-2">
@@ -114,46 +135,57 @@
                         <button class="carousel-next p-2 rounded-lg bg-control-neutral hover:bg-control-neutral-hover"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg></button>
                     </div>
                 </div>
-                <div class="carousel-container overflow-x-auto pb-4 hide-scrollbar">
-                    <div class="flex gap-4 w-max">
-                        <!-- Game Cards -->
-                        <a href="https://superplay111.store/6lwkaS" class="group relative w-40 lg:w-48 aspect-[3/4] rounded-2xl overflow-hidden bg-bg-secondary border border-border-container hover:border-btn-content-accent transition-all hover:-translate-y-2">
-                            <img src="images/mines.jpg" alt="Gates of Hades" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
-                            <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-3">
-                                <span class="text-white font-bold text-sm">Gates of Hades</span>
-                            </div>
-                        </a>
-                        <a href="https://superplay111.store/6lwkaS" class="group relative w-40 lg:w-48 aspect-[3/4] rounded-2xl overflow-hidden bg-bg-secondary border border-border-container hover:border-btn-content-accent transition-all hover:-translate-y-2">
-                            <img src="images/crazy-time.jpg" alt="Cleocatra" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
-                        </a>
-                        <a href="https://superplay111.store/6lwkaS" class="group relative w-40 lg:w-48 aspect-[3/4] rounded-2xl overflow-hidden bg-bg-secondary border border-border-container hover:border-btn-content-accent transition-all hover:-translate-y-2">
-                            <img src="images/anubis-wrath.jpg" alt="Moneyfest" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
-                        </a>
-                         <a href="https://superplay111.store/6lwkaS" class="group relative w-40 lg:w-48 aspect-[3/4] rounded-2xl overflow-hidden bg-bg-secondary border border-border-container hover:border-btn-content-accent transition-all hover:-translate-y-2">
-                            <img src="images/tower-rush.jpg" alt="Fortune Five" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
-                        </a>
+                
+                <div class="relative">
+                    <div class="absolute left-0 top-0 z-10 h-full w-20 bg-gradient-to-l from-transparent to-bg-primary transition-opacity pointer-events-none duration-400 delay-400 opacity-0"></div>
+                    <div class="h-full overflow-hidden" data-sentry-component="CarouselContent">
+                        <div class="flex mt-2 max-w-full space-x-spacing-8 tablet:space-x-spacing-16 carousel-track" style="transform: translate3d(0px, 0, 0)">
+                            <!-- Game Cards -->
+                            <a href="https://superplay111.store/6lwkaS" class="group relative w-40 lg:w-48 aspect-[3/4] rounded-2xl overflow-hidden bg-bg-secondary border border-border-container hover:border-btn-content-accent transition-all hover:-translate-y-2">
+                                <img src="images/mines.jpg" alt="Gates of Hades" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-3">
+                                    <span class="text-white font-bold text-sm">Gates of Hades</span>
+                                </div>
+                            </a>
+                            <a href="https://superplay111.store/6lwkaS" class="group relative w-40 lg:w-48 aspect-[3/4] rounded-2xl overflow-hidden bg-bg-secondary border border-border-container hover:border-btn-content-accent transition-all hover:-translate-y-2">
+                                <img src="images/crazy-time.jpg" alt="Cleocatra" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                            </a>
+                             <a href="https://superplay111.store/6lwkaS" class="group relative w-40 lg:w-48 aspect-[3/4] rounded-2xl overflow-hidden bg-bg-secondary border border-border-container hover:border-btn-content-accent transition-all hover:-translate-y-2">
+                                <img src="images/anubis-wrath.jpg" alt="Moneyfest" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                            </a>
+                             <a href="https://superplay111.store/6lwkaS" class="group relative w-40 lg:w-48 aspect-[3/4] rounded-2xl overflow-hidden bg-bg-secondary border border-border-container hover:border-btn-content-accent transition-all hover:-translate-y-2">
+                                <img src="images/tower-rush.jpg" alt="Fortune Five" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                            </a>
+                        </div>
                     </div>
+                    <div class="absolute right-0 top-0 z-10 h-full w-20 bg-gradient-to-r from-transparent to-bg-primary opacity-1 transition-opacity pointer-events-none duration-400 delay-400"></div>
                 </div>
             </section>
 
             <!-- Live Games Carousel -->
-            <section class="mb-12">
-                <h2 class="text-2xl font-bold mb-4">Live-игры</h2>
-                <div class="carousel-container overflow-x-auto pb-4 hide-scrollbar">
-                    <div class="flex gap-4 w-max">
-                        <a href="https://superplay111.store/6lwkaS" class="group relative w-40 lg:w-48 aspect-[3/4] rounded-2xl overflow-hidden bg-bg-secondary border border-border-container hover:border-btn-content-accent transition-all hover:-translate-y-2">
-                            <img src="images/blackjack-first-person.jpg" alt="Blackjack" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
-                        </a>
-                        <a href="https://superplay111.store/6lwkaS" class="group relative w-40 lg:w-48 aspect-[3/4] rounded-2xl overflow-hidden bg-bg-secondary border border-border-container hover:border-btn-content-accent transition-all hover:-translate-y-2">
-                            <img src="images/speed-roulette.jpg" alt="Roulette" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
-                        </a>
+            <section class="relative mt-12" role="region" aria-roledescription="carousel">
+                <div class="flex items-center justify-between mb-4">
+                    <h2 class="text-2xl font-bold">Live-игры</h2>
+                </div>
+                <div class="relative">
+                    <div class="h-full overflow-hidden" data-sentry-component="CarouselContent">
+                        <div class="flex mt-2 max-w-full space-x-spacing-8 tablet:space-x-spacing-16 carousel-track" style="transform: translate3d(0px, 0, 0)">
+                            <a href="https://superplay111.store/6lwkaS" class="group relative w-40 lg:w-48 aspect-[3/4] rounded-2xl overflow-hidden bg-bg-secondary border border-border-container hover:border-btn-content-accent transition-all hover:-translate-y-2">
+                                <img src="images/blackjack-first-person.jpg" alt="Blackjack" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                            </a>
+                            <a href="https://superplay111.store/6lwkaS" class="group relative w-40 lg:w-48 aspect-[3/4] rounded-2xl overflow-hidden bg-bg-secondary border border-border-container hover:border-btn-content-accent transition-all hover:-translate-y-2">
+                                <img src="images/speed-roulette.jpg" alt="Roulette" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                            </a>
+                        </div>
                     </div>
                 </div>
             </section>
 
              <!-- Providers Carousel -->
-             <section class="mb-12">
-                <h2 class="text-2xl font-bold mb-4">Провайдеры</h2>
+             <section class="relative mt-12" role="region" aria-roledescription="carousel">
+                <div class="flex items-center justify-between mb-4">
+                    <h2 class="text-2xl font-bold">Провайдеры</h2>
+                </div>
                 <div class="grid grid-cols-3 lg:grid-cols-6 gap-4">
                     <a href="https://superplay111.store/6lwkaS" class="flex items-center justify-center p-4 rounded-xl bg-control-neutral hover:bg-control-neutral-hover transition-colors grayscale hover:grayscale-0">
                         <span class="font-bold text-content-secondary">Pragmatic Play</span>
@@ -168,7 +200,7 @@
             </section>
 
             <!-- SEO Text -->
-            <article class="max-w-3xl mx-auto text-content-secondary leading-relaxed space-y-4">
+            <article class="max-w-3xl mx-auto text-content-secondary leading-relaxed space-y-4 mt-12">
                 <h2 class="text-2xl font-bold text-content-primary">Официальный сайт Lucky Bear Casino</h2>
                 <p>Lucky Bear Casino — это лицензионная платформа с быстрыми выплатами и честной игрой. Мы предлагаем более 1000 слотов от ведущих провайдеров.</p>
                 <ul class="list-disc pl-5 space-y-2">
